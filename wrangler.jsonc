@@ -2,6 +2,10 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "bolt",
   "main": "./workers/app.ts",
+  "vars": {
+    "OPENAI_LIKE_API_BASE_URL": "https://api.cloudflare.com/client/v4/accounts/450b20b05fdf32d1894c0563256e517f/ai/v1",
+    "OPENAI_LIKE_API_MODELS": "@cf/zai-org/glm-4.7-flash"
+  },
   "ai": {
   "binding": "AI"
   },
